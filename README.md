@@ -1,4 +1,4 @@
-<h1>Project Title: Bin Buddy - Smart Waste Tracking and Reporting System</h1>
+<h1>Project Title: Bin Buddy - Smart Waste Management EcoSystem</h1>
 
 <h3>📋 Project Overview</h3>
 The QR-Based Smart Bin System is a smart waste management solution designed to enable quick and efficient reporting of waste bin status through QR codes. Users can simply scan the QR code on a bin to report if it is full, damaged, or needs attention, helping authorities take faster action and maintain cleaner environments.
@@ -20,7 +20,7 @@ The QR-Based Smart Bin System is a smart waste management solution designed to e
 
 
 <h3>🛠️ Installation and Setup</h3>
-<li>Clone the repository: git clone https://github.com/your-username/Bin-Buddy.git</li>
+<li>the repository: git https://github.com/your-username/Bin-Buddy.git</li>
 <li>Navigate to the project directory: cd Bin-Buddy</li>
 <li>Install dependencies (for Node.js backend): npm install</li>
 <li>Configure the database connection in the /config folder.</li>
@@ -59,9 +59,8 @@ The QR-Based Smart Bin System is a smart waste management solution designed to e
 
 
 <h3>🙌 Contributors</h3>
-Brijesh Yadav (Project Developer)
-Satvik Shukla (Collaborator)
-Shivam Sharma (Collaborator)
+Anant Kumar Tiwari (Project Developer)
+
 
 
 <h3>📄 License</h3>
